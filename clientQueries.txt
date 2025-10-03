@@ -17,3 +17,17 @@ query getAllQuotes{
     
   }
 }
+----------------------------------
+query getUserId{
+  user(id:"6"){
+    firstName
+  }
+  
+}
+
+-----------------------------------
+query getQuoteById{
+  quote(id:"3"){
+    text
+  }
+}
